@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<solution instance="frvcpy-instance">
+	<route id="0" initialcharge="60">
+		<node id="42"></node>
+		<node id="3">
+			<charge>48.53799429346712</charge>
+		</node>
+		<node id="14">
+			<charge>0.0</charge>
+		</node>
+		<node id="7">
+			<charge>2.8257326197712587</charge>
+		</node>
+		<node id="15">
+			<charge>0.0</charge>
+		</node>
+		<node id="31"></node>
+		<node id="26">
+			<charge>0.0</charge>
+		</node>
+		<node id="31"></node>
+	</route>
+</solution>
